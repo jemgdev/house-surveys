@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "catequista": "Rudy",
+    "esMatrimonio": false,
+    "recibe": "Fatima",
+    "miembros": [
+      { "nombre": "Rudy", "recibe": false },
+      { "nombre": "Fatima", "recibe": true },
+      { "nombre": "Ruth Oyola", "recibe": false },
+      { "nombre": "Angie Calderon", "recibe": false },
+      { "nombre": "Karina Valdiviezo", "recibe": false },
+      { "nombre": "Deysi Cruz", "recibe": false },
+      { "nombre": "Marleny Jara", "recibe": false },
+      { "nombre": "Juan Pablo Medina", "recibe": false },
+      { "nombre": "Denis y Mirela", "recibe": false },
+      { "nombre": "David Diaz", "recibe": false },
+      { "nombre": "Wilmer y Flor", "recibe": false }
+    ]
+  },
+  {
+    "id": 2,
+    "catequista": "Flor Diaz",
+    "esMatrimonio": false,
+    "recibe": "Rosario Yacila",
+    "miembros": [
+      { "nombre": "Flor Diaz", "recibe": false },
+      { "nombre": "Jose Daniel Medina", "recibe": false },
+      { "nombre": "Rosario Yacila", "recibe": true },
+      { "nombre": "Moises Pardo", "recibe": false },
+      { "nombre": "Alex", "recibe": false },
+      { "nombre": "Jose Diaz", "recibe": false },
+      { "nombre": "Lucas Chunga", "recibe": false },
+      { "nombre": "Teresa Barrientos", "recibe": false },
+      { "nombre": "Carmen Yacila", "recibe": false },
+      { "nombre": "Diana y Eliberto", "recibe": false },
+      { "nombre": "Ivon Farias", "recibe": false }
+    ]
+  },
+  {
+    "id": 3,
+    "catequista": "Misael Zapata",
+    "esMatrimonio": false,
+    "recibe": "Marco y Rosa",
+    "miembros": [
+      { "nombre": "Misael Zapata", "recibe": false },
+      { "nombre": "Marco y Rosa", "recibe": true },
+      { "nombre": "Luis Chavez", "recibe": false },
+      { "nombre": "Josue y Valentina", "recibe": false },
+      { "nombre": "Evaristo Cespedes", "recibe": false },
+      { "nombre": "Amelia Oyola", "recibe": false },
+      { "nombre": "MariaGracia Chapa", "recibe": false },
+      { "nombre": "Camila", "recibe": false },
+      { "nombre": "Phercy y Cinthia", "recibe": false },
+      { "nombre": "Luis Gil y Yovana", "recibe": false }
+    ]
+  },
+  {
+    "id": 4,
+    "catequista": "Monica Guevara",
+    "esMatrimonio": false,
+    "recibe": "Luisiana",
+    "miembros": [
+      { "nombre": "Monica Guevara", "recibe": false },
+      { "nombre": "Luisiana", "recibe": true },
+      { "nombre": "Jhonatan", "recibe": false },
+      { "nombre": "Paula Rufasto", "recibe": false },
+      { "nombre": "Santiago Rufasto", "recibe": false },
+      { "nombre": "Ariana Caleron", "recibe": false },
+      { "nombre": "Piero Garcia", "recibe": false },
+      { "nombre": "Sergio", "recibe": false },
+      { "nombre": "Marta Ojeda", "recibe": false },
+      { "nombre": "Alejandra Farias", "recibe": false }
+    ]
+  }
+]
